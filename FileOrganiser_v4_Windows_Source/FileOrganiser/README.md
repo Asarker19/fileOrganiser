@@ -38,3 +38,4 @@ Supported extensions: PDF, DOCX, XLSX, XLSM, XLS, CSV, TXT and common images. Th
 * **Include = No** excludes the file regardless of the Keep setting.
 * The confirmation dialog counts files to move and files kept unchanged. Exported preview CSV includes the Keep choice and effective action.
 * Undo tracks only the files actually moved.
+* Date: 27th Nov 2026
